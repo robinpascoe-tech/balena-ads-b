@@ -80,7 +80,7 @@ services:
       - LAT=
       - LON=
     devices:
-      - "/dev/bus/usb"
+      - "/dev/bus/usb:/dev/bus/usb"
     # `expose:` is informational only on the default Compose bridge network and
     # balena-cli strips it from the composition at push time. Kept commented as
     # documentation of which ports each service makes available to peers.
